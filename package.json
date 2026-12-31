@@ -14,7 +14,7 @@
     "@angular/common": "^22.1.2",
     "@angular/compiler": "^22.1.2",
     "@angular/core": "^22.1.2",
-    "@angular/fire": "^20.0.1",
+    "@angular/fire": "^22.0.0",
     "@angular/forms": "^22.1.2",
     "@angular/platform-browser": "^22.1.2",
     "@angular/platform-browser-dynamic": "^22.1.2",
@@ -31,7 +31,7 @@
     "@ngx-formly/core": "^6.3.12",
     "@popperjs/core": "^2.11.6",
     "bootstrap": "^5.3.8",
-    "firebase": "^12.17.1",
+    "firebase": "^13.5.1",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.1"
